@@ -4,6 +4,7 @@ I build software with AI every day. I hand the work to coding agents, read every
 where they stumble. Saigon, Vietnam.
 
 **Lately**
+- ⏱️ [uptano](https://github.com/olragon/uptano): self-hosted uptime checks and alert routing that asks for a second opinion before it wakes you (Rust, source available)
 - 🩸 [awesome-blood](https://github.com/olragon/awesome-blood): a curated list of projects built in Blood, a very young language
 - 📱 [adbdav](https://github.com/olragon/adbdav): mount an Android phone on macOS as an ordinary Finder volume (Go)
 - 📺 [himedia-q10-pro-linux](https://github.com/olragon/himedia-q10-pro-linux): mainline Linux 6.18 + Debian on an old TV box
